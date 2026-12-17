@@ -4,88 +4,94 @@
 
 <table>
 <tr>
+<td align="center"><img src="./escritorio/0-winding-road.png" width="200"><br><sub>0-winding-road.png</sub></td>
 <td align="center"><img src="./escritorio/0anime10.png" width="200"><br><sub>0anime10.png</sub></td>
 <td align="center"><img src="./escritorio/0anime4.jpg" width="200"><br><sub>0anime4.jpg</sub></td>
 <td align="center"><img src="./escritorio/1126919.jpg" width="200"><br><sub>1126919.jpg</sub></td>
-<td align="center"><img src="./escritorio/117497448_p0.jpg" width="200"><br><sub>117497448_p0.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/117497448_p0.jpg" width="200"><br><sub>117497448_p0.jpg</sub></td>
 <td align="center"><img src="./escritorio/1313942.png" width="200"><br><sub>1313942.png</sub></td>
 <td align="center"><img src="./escritorio/1318225.png" width="200"><br><sub>1318225.png</sub></td>
 <td align="center"><img src="./escritorio/178.jpeg" width="200"><br><sub>178.jpeg</sub></td>
-<td align="center"><img src="./escritorio/20240202_185958.jpeg" width="200"><br><sub>20240202_185958.jpeg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/20240202_185958.jpeg" width="200"><br><sub>20240202_185958.jpeg</sub></td>
 <td align="center"><img src="./escritorio/20240503_212433.jpeg" width="200"><br><sub>20240503_212433.jpeg</sub></td>
 <td align="center"><img src="./escritorio/20241114_182527.jpeg" width="200"><br><sub>20241114_182527.jpeg</sub></td>
 <td align="center"><img src="./escritorio/20250813_230624.jpeg" width="200"><br><sub>20250813_230624.jpeg</sub></td>
-<td align="center"><img src="./escritorio/20260105_174346.jpeg" width="200"><br><sub>20260105_174346.jpeg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/20260105_174346.jpeg" width="200"><br><sub>20260105_174346.jpeg</sub></td>
 <td align="center"><img src="./escritorio/20260401_183259.jpeg" width="200"><br><sub>20260401_183259.jpeg</sub></td>
 <td align="center"><img src="./escritorio/354.jpeg" width="200"><br><sub>354.jpeg</sub></td>
-<td align="center"><img src="./escritorio/6tjq9sH.jpeg" width="200"><br><sub>6tjq9sH.jpeg</sub></td>
-<td align="center"><img src="./escritorio/723.jpeg" width="200"><br><sub>723.jpeg</sub></td>
+<td align="center"><img src="./escritorio/4enoq4ixmey41.jpg" width="200"><br><sub>4enoq4ixmey41.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/6tjq9sH.jpeg" width="200"><br><sub>6tjq9sH.jpeg</sub></td>
+<td align="center"><img src="./escritorio/71k61pmm5kd81.jpg" width="200"><br><sub>71k61pmm5kd81.jpg</sub></td>
+<td align="center"><img src="./escritorio/723.jpeg" width="200"><br><sub>723.jpeg</sub></td>
 <td align="center"><img src="./escritorio/Akiyama_Mizuki_Project_SEKAI.png" width="200"><br><sub>Akiyama_Mizuki_Project_SEKAI.png</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/Asahina_Mafuyu_Project_SEKAI.png" width="200"><br><sub>Asahina_Mafuyu_Project_SEKAI.png</sub></td>
 <td align="center"><img src="./escritorio/Fantasy-Japanese-Street.png" width="200"><br><sub>Fantasy-Japanese-Street.png</sub></td>
 <td align="center"><img src="./escritorio/GEivk0M.jpeg" width="200"><br><sub>GEivk0M.jpeg</sub></td>
+<td align="center"><img src="./escritorio/HSgyKpNbkAAtNP7.jpg" width="200"><br><sub>HSgyKpNbkAAtNP7.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/HSgyKpNbkAAtNP7.jpg" width="200"><br><sub>HSgyKpNbkAAtNP7.jpg</sub></td>
 <td align="center"><img src="./escritorio/IMG-20220112-WA0002.jpeg" width="200"><br><sub>IMG-20220112-WA0002.jpeg</sub></td>
 <td align="center"><img src="./escritorio/IMG-20220112-WA0007.jpeg" width="200"><br><sub>IMG-20220112-WA0007.jpeg</sub></td>
 <td align="center"><img src="./escritorio/Imagen 4.jpg" width="200"><br><sub>Imagen 4.jpg</sub></td>
+<td align="center"><img src="./escritorio/Imagen.jpg" width="200"><br><sub>Imagen.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/Imagen.jpg" width="200"><br><sub>Imagen.jpg</sub></td>
 <td align="center"><img src="./escritorio/J6OBnSb.jpeg" width="200"><br><sub>J6OBnSb.jpeg</sub></td>
 <td align="center"><img src="./escritorio/KRFN5yK.jpeg" width="200"><br><sub>KRFN5yK.jpeg</sub></td>
 <td align="center"><img src="./escritorio/Logo.png" width="200"><br><sub>Logo.png</sub></td>
+<td align="center"><img src="./escritorio/MuEaZbt.png" width="200"><br><sub>MuEaZbt.png</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/MuEaZbt.png" width="200"><br><sub>MuEaZbt.png</sub></td>
 <td align="center"><img src="./escritorio/Nord6.png" width="200"><br><sub>Nord6.png</sub></td>
 <td align="center"><img src="./escritorio/Paisaje12.jpg" width="200"><br><sub>Paisaje12.jpg</sub></td>
 <td align="center"><img src="./escritorio/Pastel-Window.png" width="200"><br><sub>Pastel-Window.png</sub></td>
+<td align="center"><img src="./escritorio/Q6vapQI.png" width="200"><br><sub>Q6vapQI.png</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/Q6vapQI.png" width="200"><br><sub>Q6vapQI.png</sub></td>
 <td align="center"><img src="./escritorio/Rainy Steps, Golden Petals.jpg" width="200"><br><sub>Rainy Steps, Golden Petals.jpg</sub></td>
 <td align="center"><img src="./escritorio/Sunlit Flower Boat on Azure Waters.jpg" width="200"><br><sub>Sunlit Flower Boat on Azure Waters.jpg</sub></td>
 <td align="center"><img src="./escritorio/TN1.png" width="200"><br><sub>TN1.png</sub></td>
+<td align="center"><img src="./escritorio/TN4.png" width="200"><br><sub>TN4.png</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/TN4.png" width="200"><br><sub>TN4.png</sub></td>
 <td align="center"><img src="./escritorio/TN5.png" width="200"><br><sub>TN5.png</sub></td>
 <td align="center"><img src="./escritorio/TN6.jpg" width="200"><br><sub>TN6.jpg</sub></td>
 <td align="center"><img src="./escritorio/TN7.png" width="200"><br><sub>TN7.png</sub></td>
+<td align="center"><img src="./escritorio/TN8.png" width="200"><br><sub>TN8.png</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/TN8.png" width="200"><br><sub>TN8.png</sub></td>
 <td align="center"><img src="./escritorio/UGoXvAw.png" width="200"><br><sub>UGoXvAw.png</sub></td>
 <td align="center"><img src="./escritorio/VPoNIMw.png" width="200"><br><sub>VPoNIMw.png</sub></td>
 <td align="center"><img src="./escritorio/Windblown Rooftop Reverie.jpg" width="200"><br><sub>Windblown Rooftop Reverie.jpg</sub></td>
+<td align="center"><img src="./escritorio/Xz1QHqb.png" width="200"><br><sub>Xz1QHqb.png</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/Xz1QHqb.png" width="200"><br><sub>Xz1QHqb.png</sub></td>
 <td align="center"><img src="./escritorio/YLgNlds.jpeg" width="200"><br><sub>YLgNlds.jpeg</sub></td>
 <td align="center"><img src="./escritorio/YUpwzHi.jpeg" width="200"><br><sub>YUpwzHi.jpeg</sub></td>
 <td align="center"><img src="./escritorio/Yoisaki_Kanade_Project_SEKAI.png" width="200"><br><sub>Yoisaki_Kanade_Project_SEKAI.png</sub></td>
+<td align="center"><img src="./escritorio/abstract-swirls.jpg" width="200"><br><sub>abstract-swirls.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/abstract-swirls.jpg" width="200"><br><sub>abstract-swirls.jpg</sub></td>
 <td align="center"><img src="./escritorio/akatsuki.webp" width="200"><br><sub>akatsuki.webp</sub></td>
 <td align="center"><img src="./escritorio/anime_girls.jpg" width="200"><br><sub>anime_girls.jpg</sub></td>
 <td align="center"><img src="./escritorio/anime_skull.png" width="200"><br><sub>anime_skull.png</sub></td>
+<td align="center"><img src="./escritorio/anonymous.jpg" width="200"><br><sub>anonymous.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/anonymous.jpg" width="200"><br><sub>anonymous.jpg</sub></td>
 <td align="center"><img src="./escritorio/astronauts.png" width="200"><br><sub>astronauts.png</sub></td>
 <td align="center"><img src="./escritorio/backiee-303691-landscape.jpg" width="200"><br><sub>backiee-303691-landscape.jpg</sub></td>
 <td align="center"><img src="./escritorio/balloons-at-dusk.jpg" width="200"><br><sub>balloons-at-dusk.jpg</sub></td>
+<td align="center"><img src="./escritorio/black-hole.png" width="200"><br><sub>black-hole.png</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="./escritorio/blossom-train.jpg" width="200"><br><sub>blossom-train.jpg</sub></td>
@@ -102,86 +108,92 @@
 <tr>
 <td align="center"><img src="./escritorio/carro_morado.jpg" width="200"><br><sub>carro_morado.jpg</sub></td>
 <td align="center"><img src="./escritorio/cat-in-swamp.png" width="200"><br><sub>cat-in-swamp.png</sub></td>
+<td align="center"><img src="./escritorio/catpuccin_2.png" width="200"><br><sub>catpuccin_2.png</sub></td>
 <td align="center"><img src="./escritorio/cherry-blossom-serenade.jpg" width="200"><br><sub>cherry-blossom-serenade.jpg</sub></td>
-<td align="center"><img src="./escritorio/chilling-by-window.jpg" width="200"><br><sub>chilling-by-window.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/chilling-by-window.jpg" width="200"><br><sub>chilling-by-window.jpg</sub></td>
 <td align="center"><img src="./escritorio/ciervo.jpg" width="200"><br><sub>ciervo.jpg</sub></td>
 <td align="center"><img src="./escritorio/city-dusk-reflection.jpg" width="200"><br><sub>city-dusk-reflection.jpg</sub></td>
 <td align="center"><img src="./escritorio/city-horizon.jpg" width="200"><br><sub>city-horizon.jpg</sub></td>
-<td align="center"><img src="./escritorio/city-sunset.jpg" width="200"><br><sub>city-sunset.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/city-sunset.jpg" width="200"><br><sub>city-sunset.jpg</sub></td>
 <td align="center"><img src="./escritorio/classroom.jpg" width="200"><br><sub>classroom.jpg</sub></td>
 <td align="center"><img src="./escritorio/cottagecore.jpg" width="200"><br><sub>cottagecore.jpg</sub></td>
 <td align="center"><img src="./escritorio/cotton-candy.jpg" width="200"><br><sub>cotton-candy.jpg</sub></td>
-<td align="center"><img src="./escritorio/country-road.png" width="200"><br><sub>country-road.png</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/country-road.png" width="200"><br><sub>country-road.png</sub></td>
 <td align="center"><img src="./escritorio/crane.jpg" width="200"><br><sub>crane.jpg</sub></td>
+<td align="center"><img src="./escritorio/crane.png" width="200"><br><sub>crane.png</sub></td>
 <td align="center"><img src="./escritorio/crimson-fans.jpg" width="200"><br><sub>crimson-fans.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/cristina_1.webp" width="200"><br><sub>cristina_1.webp</sub></td>
 <td align="center"><img src="./escritorio/dark-forest.jpg" width="200"><br><sub>dark-forest.jpg</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="./escritorio/dark-souls.jpg" width="200"><br><sub>dark-souls.jpg</sub></td>
 <td align="center"><img src="./escritorio/dark.jpg" width="200"><br><sub>dark.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/dark.png" width="200"><br><sub>dark.png</sub></td>
 <td align="center"><img src="./escritorio/dark_wall.webp" width="200"><br><sub>dark_wall.webp</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="./escritorio/dead_astronaut.webp" width="200"><br><sub>dead_astronaut.webp</sub></td>
 <td align="center"><img src="./escritorio/destroyed_city.webp" width="200"><br><sub>destroyed_city.webp</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/distant-towers.jpg" width="200"><br><sub>distant-towers.jpg</sub></td>
 <td align="center"><img src="./escritorio/dragon.gif" width="200"><br><sub>dragon.gif</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="./escritorio/dragon_ball.jpg" width="200"><br><sub>dragon_ball.jpg</sub></td>
 <td align="center"><img src="./escritorio/dusk-skyline.jpg" width="200"><br><sub>dusk-skyline.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/dusk-street.jpg" width="200"><br><sub>dusk-street.jpg</sub></td>
 <td align="center"><img src="./escritorio/dwarf-saber.jpg" width="200"><br><sub>dwarf-saber.jpg</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="./escritorio/earth-in-space.png" width="200"><br><sub>earth-in-space.png</sub></td>
 <td align="center"><img src="./escritorio/emo.jpg" width="200"><br><sub>emo.jpg</sub></td>
-<td align="center"><img src="./escritorio/epic.jpg" width="200"><br><sub>epic.jpg</sub></td>
-<td align="center"><img src="./escritorio/ethereal.jpg" width="200"><br><sub>ethereal.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/epic.jpg" width="200"><br><sub>epic.jpg</sub></td>
+<td align="center"><img src="./escritorio/ethereal.jpg" width="200"><br><sub>ethereal.jpg</sub></td>
+<td align="center"><img src="./escritorio/everblush-5.png" width="200"><br><sub>everblush-5.png</sub></td>
 <td align="center"><img src="./escritorio/fantasy.jpg" width="200"><br><sub>fantasy.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/fireflies-lantern.jpg" width="200"><br><sub>fireflies-lantern.jpg</sub></td>
 <td align="center"><img src="./escritorio/fondo_arknights.jpeg" width="200"><br><sub>fondo_arknights.jpeg</sub></td>
 <td align="center"><img src="./escritorio/fondo_fantasia.jpg" width="200"><br><sub>fondo_fantasia.jpg</sub></td>
+<td align="center"><img src="./escritorio/fondo_kali.jpg" width="200"><br><sub>fondo_kali.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/fondo_kali.jpg" width="200"><br><sub>fondo_kali.jpg</sub></td>
 <td align="center"><img src="./escritorio/fondo_touka.jpg" width="200"><br><sub>fondo_touka.jpg</sub></td>
 <td align="center"><img src="./escritorio/forest-platform.jpg" width="200"><br><sub>forest-platform.jpg</sub></td>
 <td align="center"><img src="./escritorio/forest.jpg" width="200"><br><sub>forest.jpg</sub></td>
+<td align="center"><img src="./escritorio/fox.jpg" width="200"><br><sub>fox.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/fox.jpg" width="200"><br><sub>fox.jpg</sub></td>
 <td align="center"><img src="./escritorio/fuji-maples.jpg" width="200"><br><sub>fuji-maples.jpg</sub></td>
 <td align="center"><img src="./escritorio/gallos.jpg" width="200"><br><sub>gallos.jpg</sub></td>
 <td align="center"><img src="./escritorio/ghost-mug.jpg" width="200"><br><sub>ghost-mug.jpg</sub></td>
+<td align="center"><img src="./escritorio/ghost.jpg" width="200"><br><sub>ghost.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/ghost.jpg" width="200"><br><sub>ghost.jpg</sub></td>
 <td align="center"><img src="./escritorio/girl-outline-colorized.png" width="200"><br><sub>girl-outline-colorized.png</sub></td>
 <td align="center"><img src="./escritorio/girl-with-fish.jpg" width="200"><br><sub>girl-with-fish.jpg</sub></td>
 <td align="center"><img src="./escritorio/girl_and_cat.webp" width="200"><br><sub>girl_and_cat.webp</sub></td>
+<td align="center"><img src="./escritorio/girl_in_temple.webp" width="200"><br><sub>girl_in_temple.webp</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/girl_in_temple.webp" width="200"><br><sub>girl_in_temple.webp</sub></td>
 <td align="center"><img src="./escritorio/girl_with_knife.webp" width="200"><br><sub>girl_with_knife.webp</sub></td>
 <td align="center"><img src="./escritorio/goblincore.jpg" width="200"><br><sub>goblincore.jpg</sub></td>
 <td align="center"><img src="./escritorio/green-car.jpg" width="200"><br><sub>green-car.jpg</sub></td>
+<td align="center"><img src="./escritorio/green-dragon-girl.jpg" width="200"><br><sub>green-dragon-girl.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/green-dragon-girl.jpg" width="200"><br><sub>green-dragon-girl.jpg</sub></td>
 <td align="center"><img src="./escritorio/green-dragon.jpg" width="200"><br><sub>green-dragon.jpg</sub></td>
 <td align="center"><img src="./escritorio/green-nature-girl-anime.jpg" width="200"><br><sub>green-nature-girl-anime.jpg</sub></td>
 <td align="center"><img src="./escritorio/gruv-samurai-cyberpunk2077-colorized.png" width="200"><br><sub>gruv-samurai-cyberpunk2077-colorized.png</sub></td>
+<td align="center"><img src="./escritorio/gruvbox.png" width="200"><br><sub>gruvbox.png</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="./escritorio/hollow-knight.png" width="200"><br><sub>hollow-knight.png</sub></td>
@@ -197,74 +209,86 @@
 </tr>
 <tr>
 <td align="center"><img src="./escritorio/k-on-chicas-anime-papel-pintado-3840x2160_54.jpg" width="200"><br><sub>k-on-chicas-anime-papel-pintado-3840x2160_54.jpg</sub></td>
+<td align="center"><img src="./escritorio/kanagawa.png" width="200"><br><sub>kanagawa.png</sub></td>
 <td align="center"><img src="./escritorio/kanagawa2.png" width="200"><br><sub>kanagawa2.png</sub></td>
 <td align="center"><img src="./escritorio/kanagawa3.jpg" width="200"><br><sub>kanagawa3.jpg</sub></td>
-<td align="center"><img src="./escritorio/kanagawa4.jpg" width="200"><br><sub>kanagawa4.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/kanagawa4.jpg" width="200"><br><sub>kanagawa4.jpg</sub></td>
+<td align="center"><img src="./escritorio/kanagawa_cappuccin.png" width="200"><br><sub>kanagawa_cappuccin.png</sub></td>
 <td align="center"><img src="./escritorio/kasane.jpg" width="200"><br><sub>kasane.jpg</sub></td>
 <td align="center"><img src="./escritorio/keyboard.png" width="200"><br><sub>keyboard.png</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/kfc.jpg" width="200"><br><sub>kfc.jpg</sub></td>
 <td align="center"><img src="./escritorio/kikis.jpg" width="200"><br><sub>kikis.jpg</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="./escritorio/kirby-and-waddle.jpg" width="200"><br><sub>kirby-and-waddle.jpg</sub></td>
 <td align="center"><img src="./escritorio/kirby-chibi-santa.jpg" width="200"><br><sub>kirby-chibi-santa.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/kirby-chibi.jpg" width="200"><br><sub>kirby-chibi.jpg</sub></td>
 <td align="center"><img src="./escritorio/kirby-santa.jpg" width="200"><br><sub>kirby-santa.jpg</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="./escritorio/kusuriya.png" width="200"><br><sub>kusuriya.png</sub></td>
 <td align="center"><img src="./escritorio/lGZvkra.png" width="200"><br><sub>lGZvkra.png</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/lantern-clouds.jpg" width="200"><br><sub>lantern-clouds.jpg</sub></td>
 <td align="center"><img src="./escritorio/lattice-window.jpg" width="200"><br><sub>lattice-window.jpg</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="./escritorio/leaves.jpg" width="200"><br><sub>leaves.jpg</sub></td>
 <td align="center"><img src="./escritorio/light-chainsaw.png" width="200"><br><sub>light-chainsaw.png</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/light-flower-branch.png" width="200"><br><sub>light-flower-branch.png</sub></td>
 <td align="center"><img src="./escritorio/light-red-forest.jpg" width="200"><br><sub>light-red-forest.jpg</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="./escritorio/little-prince.jpg" width="200"><br><sub>little-prince.jpg</sub></td>
 <td align="center"><img src="./escritorio/lone-tree.jpg" width="200"><br><sub>lone-tree.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/lotus-pond.jpg" width="200"><br><sub>lotus-pond.jpg</sub></td>
 <td align="center"><img src="./escritorio/luffy-nami.jpg" width="200"><br><sub>luffy-nami.jpg</sub></td>
+<td align="center"><img src="./escritorio/magical.jpg" width="200"><br><sub>magical.jpg</sub></td>
+<td align="center"><img src="./escritorio/marine-tunnel.png" width="200"><br><sub>marine-tunnel.png</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/magical.jpg" width="200"><br><sub>magical.jpg</sub></td>
+<td align="center"><img src="./escritorio/meadow.png" width="200"><br><sub>meadow.png</sub></td>
 <td align="center"><img src="./escritorio/melissa_6.webp" width="200"><br><sub>melissa_6.webp</sub></td>
 <td align="center"><img src="./escritorio/misty-dark-forest.jpg" width="200"><br><sub>misty-dark-forest.jpg</sub></td>
-<td align="center"><img src="./escritorio/moon-town.jpg" width="200"><br><sub>moon-town.jpg</sub></td>
+<td align="center"><img src="./escritorio/mojave_minimal.png" width="200"><br><sub>mojave_minimal.png</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/moon-town.jpg" width="200"><br><sub>moon-town.jpg</sub></td>
 <td align="center"><img src="./escritorio/mountain-dawn.jpg" width="200"><br><sub>mountain-dawn.jpg</sub></td>
 <td align="center"><img src="./escritorio/mountain.png" width="200"><br><sub>mountain.png</sub></td>
 <td align="center"><img src="./escritorio/mountains.jpg" width="200"><br><sub>mountains.jpg</sub></td>
-<td align="center"><img src="./escritorio/mxrSKdB.png" width="200"><br><sub>mxrSKdB.png</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/mxrSKdB.png" width="200"><br><sub>mxrSKdB.png</sub></td>
 <td align="center"><img src="./escritorio/neon-street.jpg" width="200"><br><sub>neon-street.jpg</sub></td>
 <td align="center"><img src="./escritorio/nice-blue-background.png" width="200"><br><sub>nice-blue-background.png</sub></td>
-<td align="center"><img src="./escritorio/nord-street.png" width="200"><br><sub>nord-street.png</sub></td>
-<td align="center"><img src="./escritorio/one-dark-leaves.jpg" width="200"><br><sub>one-dark-leaves.jpg</sub></td>
+<td align="center"><img src="./escritorio/night-clouds.png" width="200"><br><sub>night-clouds.png</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/nord-street.png" width="200"><br><sub>nord-street.png</sub></td>
+<td align="center"><img src="./escritorio/nord.png" width="200"><br><sub>nord.png</sub></td>
+<td align="center"><img src="./escritorio/one-dark-leaves.jpg" width="200"><br><sub>one-dark-leaves.jpg</sub></td>
 <td align="center"><img src="./escritorio/onimusha.jpg" width="200"><br><sub>onimusha.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/pKqP6ll.jpeg" width="200"><br><sub>pKqP6ll.jpeg</sub></td>
 <td align="center"><img src="./escritorio/pacman.webp" width="200"><br><sub>pacman.webp</sub></td>
 <td align="center"><img src="./escritorio/paper.jpg" width="200"><br><sub>paper.jpg</sub></td>
+<td align="center"><img src="./escritorio/photo_catpuccin.jpg" width="200"><br><sub>photo_catpuccin.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/photo_catpuccin.jpg" width="200"><br><sub>photo_catpuccin.jpg</sub></td>
 <td align="center"><img src="./escritorio/pikachuchill.jpg" width="200"><br><sub>pikachuchill.jpg</sub></td>
 <td align="center"><img src="./escritorio/pink-cloud-cat.jpg" width="200"><br><sub>pink-cloud-cat.jpg</sub></td>
 <td align="center"><img src="./escritorio/pixel-city.png" width="200"><br><sub>pixel-city.png</sub></td>
+<td align="center"><img src="./escritorio/pixel_cat.png" width="200"><br><sub>pixel_cat.png</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/pixel_cat.png" width="200"><br><sub>pixel_cat.png</sub></td>
 <td align="center"><img src="./escritorio/power-lines-girl.png" width="200"><br><sub>power-lines-girl.png</sub></td>
 <td align="center"><img src="./escritorio/princess.jpg" width="200"><br><sub>princess.jpg</sub></td>
+<td align="center"><img src="./escritorio/purple-aesthetic-3840x2160-18775.jpg" width="200"><br><sub>purple-aesthetic-3840x2160-18775.jpg</sub></td>
 <td align="center"><img src="./escritorio/purple-bottle.png" width="200"><br><sub>purple-bottle.png</sub></td>
 </tr>
 <tr>
@@ -286,38 +310,44 @@
 <td align="center"><img src="./escritorio/rooftop-balloons.jpg" width="200"><br><sub>rooftop-balloons.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/rose-pine2.png" width="200"><br><sub>rose-pine2.png</sub></td>
 <td align="center"><img src="./escritorio/s4VTW7n.jpeg" width="200"><br><sub>s4VTW7n.jpeg</sub></td>
 <td align="center"><img src="./escritorio/sad-astronaut.png" width="200"><br><sub>sad-astronaut.png</sub></td>
 <td align="center"><img src="./escritorio/samurai.webp" width="200"><br><sub>samurai.webp</sub></td>
-<td align="center"><img src="./escritorio/samurai_girl.webp" width="200"><br><sub>samurai_girl.webp</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/samurai_girl.webp" width="200"><br><sub>samurai_girl.webp</sub></td>
 <td align="center"><img src="./escritorio/samus.jpg" width="200"><br><sub>samus.jpg</sub></td>
 <td align="center"><img src="./escritorio/sea_waves.webp" width="200"><br><sub>sea_waves.webp</sub></td>
 <td align="center"><img src="./escritorio/sendero.jpg" width="200"><br><sub>sendero.jpg</sub></td>
-<td align="center"><img src="./escritorio/ship-at-sea.jpg" width="200"><br><sub>ship-at-sea.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/ship-2.png" width="200"><br><sub>ship-2.png</sub></td>
+<td align="center"><img src="./escritorio/ship-at-sea.jpg" width="200"><br><sub>ship-at-sea.jpg</sub></td>
 <td align="center"><img src="./escritorio/si.jpg" width="200"><br><sub>si.jpg</sub></td>
 <td align="center"><img src="./escritorio/simon.png" width="200"><br><sub>simon.png</sub></td>
-<td align="center"><img src="./escritorio/skater-street.jpg" width="200"><br><sub>skater-street.jpg</sub></td>
-<td align="center"><img src="./escritorio/sky-girl.jpg" width="200"><br><sub>sky-girl.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/skater-street.jpg" width="200"><br><sub>skater-street.jpg</sub></td>
+<td align="center"><img src="./escritorio/sky-girl.jpg" width="200"><br><sub>sky-girl.jpg</sub></td>
+<td align="center"><img src="./escritorio/sky-town.png" width="200"><br><sub>sky-town.png</sub></td>
 <td align="center"><img src="./escritorio/son.jpg" width="200"><br><sub>son.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/space-invader.png" width="200"><br><sub>space-invader.png</sub></td>
 <td align="center"><img src="./escritorio/spiderman.jpg" width="200"><br><sub>spiderman.jpg</sub></td>
 <td align="center"><img src="./escritorio/star-wars.jpg" width="200"><br><sub>star-wars.jpg</sub></td>
+<td align="center"><img src="./escritorio/stardew-valley.jpg" width="200"><br><sub>stardew-valley.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/stardew-valley.jpg" width="200"><br><sub>stardew-valley.jpg</sub></td>
 <td align="center"><img src="./escritorio/starry-night.jpg" width="200"><br><sub>starry-night.jpg</sub></td>
 <td align="center"><img src="./escritorio/starry.jpg" width="200"><br><sub>starry.jpg</sub></td>
 <td align="center"><img src="./escritorio/store.webp" width="200"><br><sub>store.webp</sub></td>
+<td align="center"><img src="./escritorio/street.jpg" width="200"><br><sub>street.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/street.jpg" width="200"><br><sub>street.jpg</sub></td>
 <td align="center"><img src="./escritorio/summer-cloud.png" width="200"><br><sub>summer-cloud.png</sub></td>
+<td align="center"><img src="./escritorio/summer-clouds.png" width="200"><br><sub>summer-clouds.png</sub></td>
 <td align="center"><img src="./escritorio/summer-shelter.jpg" width="200"><br><sub>summer-shelter.jpg</sub></td>
 <td align="center"><img src="./escritorio/summer.jpg" width="200"><br><sub>summer.jpg</sub></td>
 </tr>
@@ -325,22 +355,28 @@
 <td align="center"><img src="./escritorio/sunset-twintails.jpg" width="200"><br><sub>sunset-twintails.jpg</sub></td>
 <td align="center"><img src="./escritorio/sushi-shop.png" width="200"><br><sub>sushi-shop.png</sub></td>
 <td align="center"><img src="./escritorio/telephone-poles.jpg" width="200"><br><sub>telephone-poles.jpg</sub></td>
-<td align="center"><img src="./escritorio/the-painting.png" width="200"><br><sub>the-painting.png</sub></td>
+<td align="center"><img src="./escritorio/the-house-of-dreams-bi.jpg" width="200"><br><sub>the-house-of-dreams-bi.jpg</sub></td>
 </tr>
 <tr>
+<td align="center"><img src="./escritorio/the-painting.png" width="200"><br><sub>the-painting.png</sub></td>
+<td align="center"><img src="./escritorio/thumb-1920-1410297.png" width="200"><br><sub>thumb-1920-1410297.png</sub></td>
+<td align="center"><img src="./escritorio/tokyo-night.png" width="200"><br><sub>tokyo-night.png</sub></td>
 <td align="center"><img src="./escritorio/tokyo.jpg" width="200"><br><sub>tokyo.jpg</sub></td>
+</tr>
+<tr>
 <td align="center"><img src="./escritorio/torii-flower-field.jpg" width="200"><br><sub>torii-flower-field.jpg</sub></td>
 <td align="center"><img src="./escritorio/train-carriage.jpg" width="200"><br><sub>train-carriage.jpg</sub></td>
 <td align="center"><img src="./escritorio/train-sideview.png" width="200"><br><sub>train-sideview.png</sub></td>
+<td align="center"><img src="./escritorio/tren.jpg" width="200"><br><sub>tren.jpg</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/tren.jpg" width="200"><br><sub>tren.jpg</sub></td>
 <td align="center"><img src="./escritorio/two-girls-sunset.jpg" width="200"><br><sub>two-girls-sunset.jpg</sub></td>
 <td align="center"><img src="./escritorio/umbrella-skyline.png" width="200"><br><sub>umbrella-skyline.png</sub></td>
 <td align="center"><img src="./escritorio/underwater-girl.jpg" width="200"><br><sub>underwater-girl.jpg</sub></td>
+<td align="center"><img src="./escritorio/video_games.webp" width="200"><br><sub>video_games.webp</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="./escritorio/video_games.webp" width="200"><br><sub>video_games.webp</sub></td>
+<td align="center"><img src="./escritorio/violet-river.png" width="200"><br><sub>violet-river.png</sub></td>
 <td align="center"><img src="./escritorio/wall-01.webp" width="200"><br><sub>wall-01.webp</sub></td>
 <td align="center"><img src="./escritorio/wall-05.png" width="200"><br><sub>wall-05.png</sub></td>
 <td align="center"><img src="./escritorio/wall-06.png" width="200"><br><sub>wall-06.png</sub></td>
